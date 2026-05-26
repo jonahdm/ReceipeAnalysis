@@ -55,9 +55,11 @@ if __name__ == '__main__':
 
                 this_type = this_page_schema['@type']
 
-            except:
+            except Exception as E:
                 this_type = [None]
                 print(f'Error: {this_file}')
+                print(f'{E}')
+                print('------------------------------------------------------------------------')
 
             type_list.append(this_type)
 

@@ -9,6 +9,30 @@ brown sugar or granulated sugar,2.0,tablespoon,29.5736,mL
 lemon juice,1.0,teaspoon,4.92892,mL
 all purpose flour,0.5,teaspoon,2.46446,mL
 ground cinnamon or apple pie spice blend,0.125,teaspoon,0.616115,mL
+water,90.0,ml,90.0,mL
+cornstarch,1.0,teaspoon,4.92892,mL
+extra virgin olive oil,15.0,ml,15.0,mL
+diced guanciale,42.0,g,42.0,g
+green cabbage,680.0,g,680.0,g
+large egg,1.0,,,
+finely grated pecorino romano cheese,28.0,g,28.0,g
+finely grated parmesan cheese,28.0,g,28.0,g
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+olive oil,90.0,ml,90.0,mL
+medium yellow onion,226.0,g,226.0,g
+diamond crystal kosher salt,2.0,teaspoon,9.85784,mL
+carrot,3.0,,,
+large clove garlic,1.0,,,
+tomato paste,16.0,g,16.0,g
+miso paste,32.0,g,32.0,g
+large yellow potatoe,1.0,pound,453.592,g
+can diced tomatoe,14.5,ounce,411.06775,g
+fresh or frozen pea,454.0,g,454.0,g
+fresh dill frond,10.0,g,10.0,g
+freshly squeezed lemon juice or apple cider vinegar,15.0,ml,15.0,mL
+freshly ground pepper to taste,1.0,,,
+feta cheese for serving,1.0,,,
+crusty bread or pita for serving,1.0,,,
 whole wheat flour,425.0,g,425.0,g
 cool water,320.0,g,320.0,g
 dark or light brown sugar,50.0,g,50.0,g
@@ -22,6 +46,17 @@ benedictine,15.0,ml,15.0,mL
 peaty scotch,10.0,ml,10.0,mL
 angostura bitter,1.0,dash,0.462086,mL
 absinthe,10.0,ml,10.0,mL
+medium yellow onion,226.0,g,226.0,g
+olive oil,90.0,ml,90.0,mL
+diamond crystal kosher salt,9.0,g,9.0,g
+cloves garlic,2.0,,,
+dried oregano,3.0,g,3.0,g
+tomato paste,16.0,g,16.0,g
+white miso paste,32.0,g,32.0,g
+medium or long grain brown rice,180.0,g,180.0,g
+homemade chicken or vegetable stock or store bought low sodium chicken or vegetable broth,480.0,ml,480.0,mL
+mature spinach or similar dark green,14.0,ounce,396.893,g
+lemon wedges for garnish,1.0,,,
 extra virgin olive oil,0.5,cup,118.294,mL
 cloves garlic,2.0,,,
 small onion,1.0,cup,236.588,mL
@@ -32,6 +67,17 @@ cans whole peeled tomatoes packed in juice,28.0,ounce,793.786,g
 kosher salt and freshly ground black pepper,1.0,,,
 minced chive,1.0,,,
 toasted bread or grilled cheese for serving,1.0,,,
+unsalted butter,28.0,g,28.0,g
+white miso paste,20.0,g,20.0,g
+clove garlic,1.0,,,
+tap water,360.0,ml,360.0,mL
+reduced sodium soy sauce,15.0,ml,15.0,mL
+package,85.0,g,85.0,g
+medium baby bok choy,60.0,g,60.0,g
+chili crisp,0.5,teaspoon,2.46446,mL
+light brown sugar,0.5,teaspoon,2.46446,mL
+soft boiled egg for serving,1.0,,,
+sliced scallions for serving,1.0,,,
 to,4.0,,,
 picked roast turkey meat per tortilla,0.5,ounce,14.17475,g
 vegetable or canola oil,3.0,tablespoon,44.3604,mL
@@ -194,6 +240,10 @@ g king arthur bread flour,364.0,g,364.0,g
 g king arthur whole wheat flour,32.0,g,32.0,g
 g vital wheat gluten,4.0,g,4.0,g
 potato starch or cornstarch,1.0,,,
+melted unsalted butter or neutral oil such as vegetable oil,113.0,g,113.0,g
+large egg,1.0,,,
+package dark chocolate brownie mix,567.0,g,567.0,g
+confectioner,90.0,g,90.0,g
 extra virgin olive oil,30.0,ml,30.0,mL
 small white or yellow onion,57.0,g,57.0,g
 chipotle chile from,1.0,tablespoon,14.7868,mL
@@ -515,6 +565,9 @@ fresh green bean,454.0,g,454.0,g
 extra virgin olive oil,30.0,ml,30.0,mL
 diamond crystal kosher salt,0.75,teaspoon,3.69669,mL
 freshly ground black pepper,1.0,,,
+halloumi cheese block,453.0,g,453.0,g
+neutral oil such as vegetable or canola oil,15.0,ml,15.0,mL
+honey or hot honey,1.0,,,
 warm whole milk,240.0,ml,240.0,mL
 active dry yeast,3.0,g,3.0,g
 granulated sugar or honey,1.0,teaspoon,4.92892,mL
@@ -1665,6 +1718,16 @@ aquafaba,120.0,ml,120.0,mL
 superfine sugar,100.0,g,100.0,g
 ground green cardamom,0.25,teaspoon,1.23223,mL
 cream of tartar,0.25,teaspoon,1.23223,mL
+extra virgin olive oil,90.0,ml,90.0,mL
+medium yellow onion,1.13,kg,1130.0,g
+diamond crystal kosher salt,14.0,g,14.0,g
+brown lentil,300.0,g,300.0,g
+water,650.0,ml,650.0,mL
+ground cumin,11.0,g,11.0,g
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+medium grain rice,350.0,g,350.0,g
+salata falahiyeh,1.0,,,
+plain whole milk yogurt,1.0,,,
 loaf crusty italian bread,1.0,pound,453.592,g
 homemade chicken stock or store bought low sodium chicken broth,0.75,cup,177.441,mL
 packets unflavored gelatin,0.5,ounce,14.17475,g
@@ -2618,6 +2681,11 @@ small asian pear,170.0,g,170.0,g
 daikon radish,115.0,g,115.0,g
 medium carrot,115.0,g,115.0,g
 scallion,115.0,g,115.0,g
+g all purpose flour,240.0,g,240.0,g
+g whole wheat flour,44.0,g,44.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+plu,120.0,ml,120.0,mL
+plu,30.0,ml,30.0,mL
 unsalted butter,4.0,tablespoon,59.1472,mL
 medium cloves garlic,4.0,,,
 anchovy filet,6.0,,,
@@ -3253,6 +3321,19 @@ tabasco,0.5,teaspoon,2.46446,mL
 salt,0.5,teaspoon,2.46446,mL
 grapeseed oil,0.5,cup,118.294,mL
 olive oil,0.5,cup,118.294,mL
+neutral oil,22.0,ml,22.0,mL
+whole black mustard seed,0.5,teaspoon,2.46446,mL
+medium white or red onion,227.0,g,227.0,g
+to,1.0,,,
+ground cumin,9.0,g,9.0,g
+ground coriander seed,5.0,g,5.0,g
+water,240.0,ml,240.0,mL
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+garam masala,1.0,teaspoon,4.92892,mL
+large hard boiled egg,8.0,,,
+can coconut milk,383.0,g,383.0,g
+chopped fresh cilantro,8.0,g,8.0,g
+cooked rice,1.0,,,
 g bleached cake flour such as swans down,226.0,g,226.0,g
 baking powder,1.0,teaspoon,4.92892,mL
 diamond crystal kosher salt,2.0,g,2.0,g
@@ -4285,6 +4366,20 @@ nonstick cooking spray,1.0,,,
 g food grade lye crystal,30.0,g,30.0,g
 g water,720.0,g,720.0,g
 to pretzel salt,2.0,teaspoon,9.85784,mL
+nonstick spray,1.0,,,
+whole milk,240.0,ml,240.0,mL
+water,60.0,ml,60.0,mL
+g granulated sugar,50.0,g,50.0,g
+g active dry yeast,7.0,g,7.0,g
+g unsalted butter,42.0,g,42.0,g
+g diamond crystal kosher salt,7.0,g,7.0,g
+large egg,1.0,,,
+g all purpose flour,545.0,g,545.0,g
+g granulated sugar,265.0,g,265.0,g
+g,6.0,g,6.0,g
+g unsalted butter,113.0,g,113.0,g
+g unsalted butter,113.0,g,113.0,g
+g light brown sugar,150.0,g,150.0,g
 small red onion,0.5,,,
 red wine vinegar,1.0,,,
 marcona almond,0.5,cup,118.294,mL
@@ -4694,19 +4789,18 @@ crusty bread,1.0,,,
 gin,2.0,ounce,56.699,g
 fresh lemon juice,0.5,ounce,14.17475,g
 honey syrup,0.5,ounce,14.17475,g
-raw beet,900.0,g,900.0,g
 extra virgin olive oil,75.0,ml,75.0,mL
-kosher salt and freshly ground black pepper,1.0,,,
-sprigs rosemary or thyme,4.0,,,
-sherry vinegar,30.0,ml,30.0,mL
-agave nectar,15.0,ml,15.0,mL
-toasted pine nut,70.0,g,70.0,g
-small shallot,1.0,tablespoon,14.7868,mL
-walnut oil,15.0,ml,15.0,mL
-grapefruit,1.0,,,
-orange,1.0,,,
-loosely packed arugula leave,1.0,cup,236.588,mL
-orange zest,1.0,,,
+small russet potatoe,170.0,g,170.0,g
+plu,45.0,ml,45.0,mL
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+lean ground beef,224.0,g,224.0,g
+homemade taco seasoning or store bought taco seasoning,20.0,g,20.0,g
+mexican blend shredded cheese,114.0,g,114.0,g
+chopped tomatoe,1.0,,,
+chopped white onion,1.0,,,
+cilantro,1.0,,,
+pickled jalapeno,1.0,,,
+sour cream,1.0,,,
 vegetable oil,1.0,tablespoon,14.7868,mL
 small hot green chili,3.0,,,
 whole black mustard seed,1.0,teaspoon,4.92892,mL
@@ -5000,6 +5094,15 @@ sugar,3.0,tablespoon,44.3604,mL
 cornstarch,1.0,tablespoon,14.7868,mL
 kosher salt,2.0,g,2.0,g
 bourbon,30.0,ml,30.0,mL
+neutral oil,5.0,ml,5.0,mL
+whole coriander seed,32.0,g,32.0,g
+whole cumin seed,4.0,g,4.0,g
+shah jeera,2.0,g,2.0,g
+whole black mustard seed,6.0,g,6.0,g
+g cassia bark,4.0,g,4.0,g
+whole black peppercorn,1.0,g,1.0,g
+whole clove,0.5,g,0.5,g
+reshampatti or kashmiri chile powder,2.0,g,2.0,g
 lemon,1.3,kg,1300.0,g
 sugar,400.0,g,400.0,g
 cold water,700.0,ml,700.0000000000001,mL
@@ -5073,6 +5176,50 @@ bottles lager or light ale,12.0,ounce,340.19399999999996,g
 natural casing all beef hot dog,2.0,pound,907.184,g
 hot dog bun,1.0,,,
 mustard,1.0,,,
+mayonnaise,60.0,ml,60.0,mL
+ketchup,60.0,ml,60.0,mL
+yellow mustard,15.0,ml,15.0,mL
+worcestershire sauce,15.0,ml,15.0,mL
+chili powder,1.0,teaspoon,4.92892,mL
+ground cumin,0.5,teaspoon,2.46446,mL
+garlic powder,0.5,teaspoon,2.46446,mL
+all purpose flour,65.0,g,65.0,g
+large egg,1.0,,,
+panko breadcrumb,43.0,g,43.0,g
+boneless skinless chicken breast half,7.0,ounce,198.4465,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+neutral oil,1.0,,,
+soft baguette,226.0,g,226.0,g
+salted butter,56.0,g,56.0,g
+shredded iceberg lettuce,60.0,g,60.0,g
+small red onion,60.0,g,60.0,g
+medium tomatoe,170.0,g,170.0,g
+irish cheddar cheese,120.0,g,120.0,g
+large egg,1.0,,,
+medium cloves garlic,2.0,,,
+fresh lemon juice,15.0,ml,15.0,mL
+neutral oil such as canola or vegetable,120.0,ml,120.0,mL
+extra virgin olive oil,120.0,ml,120.0,mL
+packed fresh herbs such as basil,22.0,g,22.0,g
+kosher salt to taste,1.0,,,
+freshly ground black pepper,1.0,,,
+slices thick cut bacon,8.0,ounce,226.796,g
+slices high quality sandwich bread,4.0,,,
+super fresh,1.0,cup,236.588,mL
+white balsamic vinegar or apple cider vinegar,15.0,ml,15.0,mL
+ripe avocado,2.0,,,
+all purpose flour,30.0,g,30.0,g
+granulated sugar,50.0,g,50.0,g
+plu,16.0,g,16.0,g
+baking powder,0.5,teaspoon,2.46446,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+unsalted butter,56.0,g,56.0,g
+dark chocolate,56.0,g,56.0,g
+large egg,2.0,,,
+vanilla extract,2.0,teaspoon,9.85784,mL
+cold raspberry jam,60.0,ml,60.0,mL
+fresh raspberrie,1.0,,,
 heavy cream,2.0,cup,473.176,mL
 whole milk,1.0,cup,236.588,mL
 large or two small bunches fresh mint leave,1.0,,,
@@ -5097,6 +5244,45 @@ vanilla extract,1.0,teaspoon,4.92892,mL
 diamond crystal kosher salt,0.25,teaspoon,1.23223,mL
 g semi sweet or dark chocolate,170.0,g,170.0,g
 g unsalted butter,42.0,g,42.0,g
+nabulsi or fresh mozzarella cheese,170.0,g,170.0,g
+pinch mastic crystal,1.0,,,
+walnut,80.0,g,80.0,g
+golden raisin,32.0,g,32.0,g
+sugar,20.0,g,20.0,g
+cinnamon,0.25,teaspoon,1.23223,mL
+orange blossom water,20.0,ml,20.0,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+g all purpose flour,65.0,g,65.0,g
+g finely ground semolina,20.0,g,20.0,g
+g granulated sugar,13.0,g,13.0,g
+active dry yeast,0.25,teaspoon,1.23223,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+water,160.0,ml,160.0,mL
+baking soda,0.125,teaspoon,0.616115,mL
+neutral oil such as vegetable oil for frying,1.0,,,
+granulated sugar,200.0,g,200.0,g
+water,120.0,ml,120.0,mL
+orange blossom water,30.0,ml,30.0,mL
+fresh lemon juice,5.0,ml,5.0,mL
+finely chopped raw pistachio,1.0,tablespoon,14.7868,mL
+g granulated sugar,100.0,g,100.0,g
+heavy cream,120.0,ml,120.0,mL
+pinch kosher salt,1.0,,,
+nonstick cooking spray,1.0,,,
+digestive cookie,240.0,g,240.0,g
+pinch kosher salt,1.0,,,
+g unsalted butter,100.0,g,100.0,g
+large very ripe banana,325.0,g,325.0,g
+g dark brown sugar,75.0,g,75.0,g
+half and half,480.0,ml,480.0,mL
+large egg yolk,4.0,,,
+g cornstarch,28.0,g,28.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+g unsalted butter,28.0,g,28.0,g
+dark rum,15.0,ml,15.0,mL
+vanilla extract,1.0,teaspoon,4.92892,mL
+g pecan,110.0,g,110.0,g
+heavy cream,120.0,ml,120.0,mL
 medium cloves garlic,2.0,,,
 pine nut,30.0,g,30.0,g
 basil leave,3.0,ounce,85.04849999999999,g
@@ -5104,6 +5290,19 @@ coarse sea salt,1.0,,,
 grated parmigiano reggiano,0.75,ounce,21.262124999999997,g
 pecorino fiore sardo,0.75,ounce,21.262124999999997,g
 mildly flavored extra virgin olive oil,175.0,ml,175.00000000000003,mL
+small red potatoe,907.0,g,907.0,g
+carrot,907.0,g,907.0,g
+pickling spice,3.0,tablespoon,44.3604,mL
+diamond crystal kosher salt,3.0,teaspoon,14.78676,mL
+homemade chicken stock or store bought low sodium chicken broth,4.0,cup,946.352,mL
+water,240.0,ml,240.0,mL
+corned beef brisket flat or point cut roast,1.81,kg,1810.0,g
+green cabbage,680.0,g,680.0,g
+room temperature unsalted butter,85.0,g,85.0,g
+clove garlic,1.0,,,
+dijon mustard,15.0,ml,15.0,mL
+whole grain mustard,15.0,ml,15.0,mL
+finely chopped fresh parsley,1.0,tablespoon,14.7868,mL
 unsalted butter,2.0,tablespoon,29.5736,mL
 large leek,2.0,,,
 homemade or store bought low sodium chicken stock,1.0,quart,946.353,mL
@@ -5138,6 +5337,13 @@ large celery rib,4.0,,,
 crushed medium cloves garlic,8.0,,,
 large sprigs parsley,2.0,,,
 packets unflavored gelatin,120.0,ml,120.0,mL
+creme fraiche,4.0,tablespoon,59.1472,mL
+dry white wine,4.0,tablespoon,59.1472,mL
+dijon mustard,2.0,tablespoon,29.5736,mL
+whole grain mustard,2.0,tablespoon,29.5736,mL
+bunches asparagu,2.0,,,
+kosher salt and freshly ground black pepper,1.0,,,
+boneless skinless salmon filet,6.0,ounce,170.09699999999998,g
 fresh strawberrie,30.0,ounce,850.485,g
 sugar,0.25,cup,59.147,mL
 proof liquor such as vodka or,4.0,tablespoon,59.1472,mL
@@ -5145,6 +5351,15 @@ half and half,2.0,cup,473.176,mL
 corn syrup,0.5,cup,118.294,mL
 kosher salt,0.5,teaspoon,2.46446,mL
 scant drops of lemon juice,1.0,,,
+neutral oil,5.0,ml,5.0,mL
+whole coriander seed,32.0,g,32.0,g
+whole cumin seed,4.0,g,4.0,g
+shah jeera,2.0,g,2.0,g
+whole black mustard seed,6.0,g,6.0,g
+g cassia bark,4.0,g,4.0,g
+whole black peppercorn,1.0,g,1.0,g
+whole clove,0.5,g,0.5,g
+reshampatti or kashmiri chile powder,2.0,g,2.0,g
 unsalted butter,6.0,tablespoon,88.7208,mL
 skirt steak,2.0,pound,907.184,g
 kosher salt and freshly ground black pepper,1.0,,,
@@ -5217,6 +5432,19 @@ cans dark red kidney bean,14.0,ounce,396.893,g
 vodka or bourbon,2.0,tablespoon,29.5736,mL
 kosher salt,1.0,,,
 to masa,3.0,tablespoon,44.3604,mL
+bittersweet chocolate,255.0,g,255.0,g
+heavy whipping cream,240.0,ml,240.0,mL
+fine instant espresso powder,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,2.0,g,2.0,g
+large egg,4.0,,,
+granulated sugar,66.0,g,66.0,g
+sheets lightly salted matzo,5.0,,,
+hot espresso or strong brewed coffee,180.0,ml,180.0,mL
+raw hazelnut,130.0,g,130.0,g
+granulated sugar,100.0,g,100.0,g
+heavy whipping cream,240.0,ml,240.0,mL
+g powdered sugar,28.0,g,28.0,g
+chocolate shavings or curl,1.0,,,
 grams bread flour or all purpose flour,300.0,gram,300.0,g
 grams salt,4.5,gram,4.5,g
 grams yeast,3.0,gram,3.0,g
@@ -5983,6 +6211,27 @@ whole milk,300.0,ml,300.0,mL
 vanilla extract,0.5,teaspoon,2.46446,mL
 semi sweet chocolate chip,85.0,g,85.0,g
 homemade or store bought whipped cream for serving,1.0,,,
+homemade vegetable or chicken stock or store bought low sodium vegetable or chicken broth,960.0,ml,960.0,mL
+cups water,360.0,ml,360.0,mL
+dry sherry,120.0,ml,120.0,mL
+extra virgin olive oil,60.0,ml,60.0,mL
+tomato paste,30.0,ml,30.0,mL
+smoked paprika,2.0,teaspoon,9.85784,mL
+ground cumin,1.0,teaspoon,4.92892,mL
+ground coriander,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,2.0,teaspoon,9.85784,mL
+to cayenne pepper,0.5,teaspoon,2.46446,mL
+plum tomatoe,340.0,g,340.0,g
+dried french green lentil,0.25,cup,59.147,mL
+medium carrot,226.0,g,226.0,g
+medium yellow onion,226.0,g,226.0,g
+medium cloves garlic,6.0,,,
+sprigs thyme,4.0,,,
+bay leave,2.0,,,
+baby spinach,140.0,g,140.0,g
+sherry vinegar,10.0,ml,10.0,mL
+freshly ground pepper to taste,1.0,,,
+chopped fresh cilantro or parsley leaves and tender stem,0.5,cup,118.294,mL
 freshly ground beef,340.0,g,340.0,g
 japanese black vinegar or chinese chinkiang vinegar,30.0,ml,30.0,mL
 kosher salt,1.0,,,
@@ -6015,6 +6264,19 @@ sugar,2.0,tablespoon,29.5736,mL
 coarsely crushed black peppercorn,2.0,tablespoon,29.5736,mL
 small and thin green onion,16.0,,,
 cooked white rice for serving,1.0,,,
+bittersweet chocolate,255.0,g,255.0,g
+heavy whipping cream,240.0,ml,240.0,mL
+fine instant espresso powder,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,2.0,g,2.0,g
+large egg,4.0,,,
+granulated sugar,66.0,g,66.0,g
+sheets lightly salted matzo,5.0,,,
+hot espresso or strong brewed coffee,180.0,ml,180.0,mL
+raw hazelnut,130.0,g,130.0,g
+granulated sugar,100.0,g,100.0,g
+heavy whipping cream,240.0,ml,240.0,mL
+g powdered sugar,28.0,g,28.0,g
+chocolate shavings or curl,1.0,,,
 black sesame seed,0.25,cup,59.147,mL
 half and half,3.0,cup,709.764,mL
 sugar,0.75,cup,177.441,mL
@@ -8244,6 +8506,25 @@ cherry tomatoe,170.0,g,170.0,g
 medium cloves garlic,4.0,,,
 smoked paprika,1.0,teaspoon,4.92892,mL
 dried oregano,1.0,teaspoon,4.92892,mL
+g all purpose flour,230.0,g,230.0,g
+diamond crystal kosher salt,3.0,g,3.0,g
+g room temperature water,120.0,g,120.0,g
+g cold unsalted butter,125.0,g,125.0,g
+g room temperature unsalted butter,20.0,g,20.0,g
+g granulated sugar,226.0,g,226.0,g
+one,1.0,,,
+two,1.0,,,
+two,10.0,g,10.0,g
+vanilla bean,1.0,,,
+g water,110.0,g,110.0,g
+g cornstarch,30.0,g,30.0,g
+g heavy cream,165.0,g,165.0,g
+g whole milk,400.0,g,400.0,g
+egg yolks from about,100.0,g,100.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+g syrup,290.0,g,290.0,g
+confectioner,1.0,,,
+ground cinnamon,1.0,,,
 g granulated sugar,186.0,g,186.0,g
 g dark brown sugar,62.0,g,62.0,g
 g cornstarch,36.0,g,36.0,g
@@ -8928,6 +9209,21 @@ roughly chopped kale,4.0,cup,946.352,mL
 to,2.0,,,
 extra virgin olive oil,2.0,tablespoon,29.5736,mL
 freshly ground black pepper,1.0,,,
+g unsalted butter,168.0,g,168.0,g
+can full fat coconut milk,13.5,ounce,382.71825,g
+vanilla paste,2.0,teaspoon,9.85784,mL
+g glutinous or sweet rice flour,454.0,g,454.0,g
+g granulated sugar,454.0,g,454.0,g
+g nonfat milk powder,18.0,g,18.0,g
+g baking powder,11.0,g,11.0,g
+g diamond crystal kosher salt,5.0,g,5.0,g
+large eggs plu,5.0,,,
+can evaporated milk,12.0,ounce,340.19399999999996,g
+water,120.0,ml,120.0,mL
+lemon juice from,30.0,ml,30.0,mL
+caster or superfine sugar,15.0,g,15.0,g
+ground cinnamon,0.125,teaspoon,0.616115,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
 can whole tomatoe,15.0,ounce,425.2425,g
 loosely packed basil leave,0.25,cup,59.147,mL
 extra virgin olive oil,3.0,tablespoon,44.3604,mL
@@ -9690,6 +9986,16 @@ red wine vinegar,1.0,,,
 sugar,1.0,,,
 freshly toasted sliced bread,1.0,,,
 halved garlic clove,1.0,,,
+bone in pork shoulder,1.36,kg,1360.0,g
+large onion,284.0,g,284.0,g
+stalks celery,3.0,,,
+bay leave,2.0,,,
+pinhead or steel cut oat,400.0,g,400.0,g
+diamond crystal kosher salt,0.5,tablespoon,7.3934,mL
+freshly ground black pepper,1.0,tablespoon,14.7868,mL
+dried ground sage,0.5,teaspoon,2.46446,mL
+msg neutral oil such a vegetable oil or bacon fat for pan frying goetta slice,1.0,teaspoon,4.92892,mL
+neutral oil such a vegetable oil or bacon fat for pan frying goetta slice,1.0,,,
 about whole,1.0,kg,1000.0,g
 lemon juice or,30.0,ml,30.0,mL
 pure sea salt or kosher salt,1.0,teaspoon,4.92892,mL
@@ -11046,6 +11352,18 @@ pisang awak banana,450.0,g,450.0,g
 sugar,45.0,g,45.0,g
 diamond crystal kosher salt,0.25,teaspoon,1.23223,mL
 unsalted roasted peanut,50.0,g,50.0,g
+whole milk,960.0,ml,960.0,mL
+vanilla bean,1.0,teaspoon,4.92892,mL
+g granulated sugar,226.0,g,226.0,g
+g cornstarch,60.0,g,60.0,g
+diamond crystal kosher salt,0.75,teaspoon,3.69669,mL
+yolks from,140.0,g,140.0,g
+g creamy peanut butter,85.0,g,85.0,g
+digestive biscuit,240.0,g,240.0,g
+medium banana,775.0,g,775.0,g
+heavy cream,480.0,ml,480.0,mL
+powdered sugar,8.0,g,8.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
 slice bacon,6.0,,,
 yellow cornmeal,1.0,cup,236.588,mL
 all purpose flour,1.0,cup,236.588,mL
@@ -11967,6 +12285,19 @@ all purpose flour,125.0,g,125.0,g
 egg,2.0,,,
 fine breadcrumb,140.0,g,140.0,g
 sunflower oil or mild olive oil for frying,1.0,,,
+large egg,1.0,,,
+medium cloves garlic,2.0,,,
+fresh lemon juice,15.0,ml,15.0,mL
+neutral oil such as canola or vegetable,120.0,ml,120.0,mL
+extra virgin olive oil,120.0,ml,120.0,mL
+packed fresh herbs such as basil,22.0,g,22.0,g
+kosher salt to taste,1.0,,,
+freshly ground black pepper,1.0,,,
+slices thick cut bacon,8.0,ounce,226.796,g
+slices high quality sandwich bread,4.0,,,
+super fresh,1.0,cup,236.588,mL
+white balsamic vinegar or apple cider vinegar,15.0,ml,15.0,mL
+ripe avocado,2.0,,,
 nutritional yeast,3.0,tablespoon,44.3604,mL
 dried mushroom,0.25,ounce,7.087375,g
 finely grated zest from,0.25,teaspoon,1.23223,mL
@@ -18962,6 +19293,14 @@ cinnamon,1.0,teaspoon,4.92892,mL
 salt,0.25,teaspoon,1.23223,mL
 unsalted butter,10.0,tablespoon,147.868,mL
 vanilla extract,2.0,teaspoon,9.85784,mL
+sheet puff pastry from,245.0,g,245.0,g
+all purpose flour,1.0,,,
+large egg beaten lightly with water,1.0,teaspoon,4.92892,mL
+kosher salt and freshly ground black pepper,1.0,,,
+full fat philadelphia cream cheese,340.0,g,340.0,g
+pepper jelly,155.0,g,155.0,g
+thinly sliced scallion,1.0,,,
+toasted white sesame seed,1.0,,,
 medium or large shrimp,1.0,pound,453.592,g
 shaoxing rice wine,1.0,tablespoon,14.7868,mL
 salt,0.5,teaspoon,2.46446,mL
@@ -20428,6 +20767,27 @@ fish sauce,1.0,,,
 cooked white rice,1.0,,,
 scallion,1.0,,,
 homemade or store bought fried garlic,1.0,,,
+olive oil,30.0,ml,30.0,mL
+medium yellow onion,455.0,g,455.0,g
+medium cloves garlic,15.0,g,15.0,g
+ground turmeric,0.5,teaspoon,2.46446,mL
+ground ginger,0.5,teaspoon,2.46446,mL
+ground coriander,0.5,teaspoon,2.46446,mL
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+freshly ground black pepper,0.25,teaspoon,1.23223,mL
+boneless lamb neck or lamb stew meat,1.13,kg,1130.0,g
+a small bunch of cilantro sprig,1.0,,,
+homemade chicken stock or homemade vegetable stock or store bought chicken or vegetable broth,120.0,ml,120.0,mL
+soft pitted prune,300.0,g,300.0,g
+homemade chicken stock or homemade vegetable stock or store bought chicken or vegetable broth,120.0,ml,120.0,mL
+honey,45.0,ml,45.0,mL
+olive oil,7.5,ml,7.5,mL
+ground cinnamon,0.75,teaspoon,3.69669,mL
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+freshly ground black pepper,0.25,teaspoon,1.23223,mL
+reserved cilantro leave,1.0,,,
+loaf of crusty bread,1.0,,,
+toasted sesame seeds for serving,1.0,,,
 ice,1.0,,,
 pyrat xo reserve rum or other aged rum,0.5,ounce,14.17475,g
 freshly squeezed lime juice,0.75,ounce,21.262124999999997,g
@@ -21576,6 +21936,19 @@ superfine sugar,1.0,teaspoon,4.92892,mL
 water,2.0,teaspoon,9.85784,mL
 bourbon,2.0,ounce,56.699,g
 fresh mint,1.0,,,
+medium navel orange,200.0,g,200.0,g
+diamond crystal kosher salt,47.0,g,47.0,g
+packed light brown sugar,74.0,g,74.0,g
+medium cloves garlic,5.0,,,
+minced fresh thyme leave,2.0,tablespoon,29.5736,mL
+minced fresh rosemary,1.0,tablespoon,14.7868,mL
+fennel seed,1.0,tablespoon,14.7868,mL
+bone in fresh ham,4.5,kg,4500.0,g
+water,700.0,ml,700.0000000000001,mL
+pure maple syrup,45.0,ml,45.0,mL
+bourbon,30.0,ml,30.0,mL
+dijon mustard,15.0,ml,15.0,mL
+black pepper,1.0,teaspoon,4.92892,mL
 large chicken,2.3,kg,2300.0,g
 neutral flavored oil,15.0,ml,15.0,mL
 kosher salt,1.0,,,
@@ -22191,19 +22564,27 @@ extra virgin olive oil,0.25,cup,59.147,mL
 sherry vinegar,0.5,tablespoon,7.3934,mL
 chopped fresh dill leave,0.5,cup,118.294,mL
 freshly ground black pepper,1.0,,,
-vegetable oil,2.0,teaspoon,9.85784,mL
-large white onion,0.5,cup,118.294,mL
-poblano pepper,1.0,cup,236.588,mL
-fresh mexican chorizo,0.5,pound,226.796,g
-chipotle chili in adobo sauce,1.0,tablespoon,14.7868,mL
-warm corn tortilla,24.0,,,
-chopped fresh cilantro leaves and fine stem,0.25,cup,59.147,mL
-recipe salsa verde,1.0,,,
-mexican crema or sour cream,1.0,cup,236.588,mL
-lime,2.0,,,
-crumbled queso fresco,0.5,cup,118.294,mL
-radishe,12.0,,,
-avocado,1.0,,,
+all purpose flour,30.0,g,30.0,g
+granulated sugar,50.0,g,50.0,g
+plu,16.0,g,16.0,g
+baking powder,0.5,teaspoon,2.46446,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+unsalted butter,56.0,g,56.0,g
+dark chocolate,56.0,g,56.0,g
+large egg,2.0,,,
+vanilla extract,2.0,teaspoon,9.85784,mL
+cold raspberry jam,60.0,ml,60.0,mL
+fresh raspberrie,1.0,,,
+vegetable or canola oil,30.0,ml,30.0,mL
+mexican green onion,84.0,g,84.0,g
+diced green cabbage,70.0,g,70.0,g
+fresh mexican chorizo,227.0,g,227.0,g
+cooked white rice,525.0,g,525.0,g
+medium cloves garlic,4.0,,,
+pickled jalapenos from one can,45.0,g,45.0,g
+kosher salt,1.0,,,
+cotija cheese,1.0,,,
+lime and cilantro for serving,1.0,,,
 raw pecan halve,55.0,g,55.0,g
 powdered sugar,40.0,g,40.0,g
 all purpose flour,110.0,g,110.0,g
@@ -22821,15 +23202,21 @@ pickled jalapeno,2.0,,,
 grated jack,4.0,ounce,113.398,g
 flour tortilla,2.0,,,
 homemade or store bought salsa verde,0.5,cup,118.294,mL
-block firm tofu,400.0,g,400.0,g
-vegetable oil,45.0,ml,45.0,mL
-recipe peanut tamarind dipping sauce,1.0,,,
-large carrot,1.0,,,
-pea green,4.0,ounce,113.398,g
-mixed picked fresh herb,2.0,cup,473.176,mL
-chopped toasted peanut,1.0,,,
-finely sliced thai bird or serrano chili pepper,1.0,,,
-dried spring roll rice paper wrapper,20.0,,,
+small red onion,2.0,ounce,56.699,g
+apple cider vinegar,30.0,ml,30.0,mL
+water,30.0,ml,30.0,mL
+slices thick cut bacon,6.0,,,
+fresh sweet peas or thawed frozen pea,453.0,g,453.0,g
+mayonnaise,75.0,ml,75.0,mL
+sour cream,43.0,ml,43.0,mL
+clove garlic,1.0,,,
+honey,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,0.75,teaspoon,3.69669,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+thinly sliced chive,1.0,tablespoon,14.7868,mL
+minced fresh dill,1.0,tablespoon,14.7868,mL
+grated lemon zest,1.0,teaspoon,4.92892,mL
+sharp cheddar cheese,85.0,g,85.0,g
 medium cloves garlic,2.0,,,
 dijon mustard,10.0,ml,10.0,mL
 fresh juice from,15.0,ml,15.0,mL
@@ -22869,6 +23256,12 @@ dried oregano,1.0,teaspoon,4.92892,mL
 ground fennel seed,0.75,teaspoon,3.69669,mL
 ground meat,680.0,g,680.0,g
 recipe quick and easy italian american tomato sauce,1.0,,,
+whole milk,720.0,ml,720.0,mL
+fine ground cornmeal,150.0,g,150.0,g
+baking powder,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,45.0,g,45.0,g
+butter,45.0,g,45.0,g
+large egg,3.0,,,
 extra virgin olive oil,30.0,ml,30.0,mL
 large leek,225.0,g,225.0,g
 medium ribs celery,170.0,g,170.0,g
@@ -22950,6 +23343,18 @@ vanilla extract,0.125,teaspoon,0.616115,mL
 diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
 whole milk,30.0,ml,30.0,mL
 mini or regular chocolate chip,2.0,tablespoon,29.5736,mL
+yellow potatoe,680.0,g,680.0,g
+unsalted butter,28.0,g,28.0,g
+large leek,340.0,g,340.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+cooked ham,225.0,g,225.0,g
+gruyere cheese,340.0,g,340.0,g
+large egg,6.0,,,
+half and half,360.0,ml,360.0,mL
+dijon mustard,1.0,tablespoon,14.7868,mL
+chopped fresh thyme,1.0,tablespoon,14.7868,mL
+minced fresh chive,2.0,tablespoon,29.5736,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
 dry,175.0,g,175.0,g
 double concentrated tomato paste,45.0,g,45.0,g
 diamond crystal kosher salt,8.0,g,8.0,g
@@ -23395,6 +23800,16 @@ salt,1.0,,,
 corn tortilla,12.0,,,
 vegetable oil,2.0,tablespoon,29.5736,mL
 cilantro leave,0.5,cup,118.294,mL
+bone in pork shoulder,1.36,kg,1360.0,g
+large onion,284.0,g,284.0,g
+stalks celery,3.0,,,
+bay leave,2.0,,,
+pinhead or steel cut oat,400.0,g,400.0,g
+diamond crystal kosher salt,0.5,tablespoon,7.3934,mL
+freshly ground black pepper,1.0,tablespoon,14.7868,mL
+dried ground sage,0.5,teaspoon,2.46446,mL
+msg neutral oil such a vegetable oil or bacon fat for pan frying goetta slice,1.0,teaspoon,4.92892,mL
+neutral oil such a vegetable oil or bacon fat for pan frying goetta slice,1.0,,,
 ripe beefsteak tomatoe,450.0,g,450.0,g
 coarse sea salt such as maldon or fleur de sel,1.0,,,
 olive oil packed ventresca tuna can,85.0,g,85.0,g
@@ -23446,6 +23861,19 @@ orange zest from,1.0,tablespoon,14.7868,mL
 lime zest from,0.5,teaspoon,2.46446,mL
 can chilled black grass jelly,19.0,ounce,538.6405,g
 sweetened condensed milk,1.0,,,
+medium navel orange,200.0,g,200.0,g
+diamond crystal kosher salt,47.0,g,47.0,g
+packed light brown sugar,74.0,g,74.0,g
+medium cloves garlic,5.0,,,
+minced fresh thyme leave,2.0,tablespoon,29.5736,mL
+minced fresh rosemary,1.0,tablespoon,14.7868,mL
+fennel seed,1.0,tablespoon,14.7868,mL
+bone in fresh ham,4.5,kg,4500.0,g
+water,700.0,ml,700.0000000000001,mL
+pure maple syrup,45.0,ml,45.0,mL
+bourbon,30.0,ml,30.0,mL
+dijon mustard,15.0,ml,15.0,mL
+black pepper,1.0,teaspoon,4.92892,mL
 extra virgin olive oil,3.0,tablespoon,44.3604,mL
 head escarole,1.0,quart,946.353,mL
 medium onion,1.0,cup,236.588,mL
@@ -23508,6 +23936,24 @@ to,2.0,teaspoon,9.85784,mL
 mayonnaise,30.0,ml,30.0,mL
 fresh juice from,15.0,ml,15.0,mL
 chili powder or hot chili flake,1.0,,,
+dried great northern white beans or cannellini white bean,1.0,pound,453.592,g
+diamond crystal kosher salt,36.0,g,36.0,g
+baking soda,10.0,g,10.0,g
+olive oil,45.0,ml,45.0,mL
+large yellow onion,285.0,g,285.0,g
+cloves garlic,15.0,g,15.0,g
+tomato paste,0.5,tablespoon,7.3934,mL
+ground cumin,0.5,teaspoon,2.46446,mL
+sweet paprika,0.5,teaspoon,2.46446,mL
+ground turmeric,1.0,teaspoon,4.92892,mL
+ground ginger,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,4.0,teaspoon,19.71568,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+boneless lamb stew meat,567.0,g,567.0,g
+drained brined white beans from above,1.0,,,
+large tomatoe,285.0,g,285.0,g
+homemade chicken or vegetable stock or store bought low sodium chicken or vegetable broth,960.0,ml,960.0,mL
+chopped cilantro,1.0,,,
 long grain white rice,1.0,cup,236.588,mL
 water,0.75,cup,177.441,mL
 pinch of salt,1.0,,,
@@ -23850,6 +24296,21 @@ all purpose flour,4.0,cup,946.352,mL
 salt,0.5,teaspoon,2.46446,mL
 unsalted butter,7.0,tablespoon,103.5076,mL
 ice water,1.0,cup,236.588,mL
+g cake flour,388.0,g,388.0,g
+cornstarch,2.0,tablespoon,29.5736,mL
+baking powder,2.0,teaspoon,9.85784,mL
+diamond crystal kosher salt,4.0,g,4.0,g
+baking soda,0.5,teaspoon,2.46446,mL
+g sugar,454.0,g,454.0,g
+g unsalted butter,110.0,g,110.0,g
+g canola oil,100.0,g,100.0,g
+whole eggs plu,2.0,,,
+imitation vanilla extract or vanilla flavor,22.0,ml,22.0,mL
+yellow food coloring,2.0,drop,0.1026858,mL
+g buttermilk,115.0,g,115.0,g
+rainbow confetti sprinkle,0.25,cup,59.147,mL
+batch stella park,0.5,cup,118.294,mL
+rainbow confetti sprinkle,0.5,cup,118.294,mL
 pita,170.0,g,170.0,g
 extra virgin olive oil,90.0,ml,90.0,mL
 fresh lemon juice from,60.0,ml,60.0,mL
@@ -24706,6 +25167,22 @@ kosher salt,0.125,teaspoon,0.616115,mL
 large egg,4.0,,,
 frisee,6.0,ounce,170.09699999999998,g
 freshly ground black pepper,1.0,pinch,0.231043,mL
+blanched or natural almond flour,226.0,g,226.0,g
+unsalted butter,170.0,g,170.0,g
+granulated sugar,200.0,g,200.0,g
+orange zest from,0.5,teaspoon,2.46446,mL
+all purpose flour,32.0,g,32.0,g
+large egg,2.0,,,
+brandy or dark rum,30.0,ml,30.0,mL
+almond extract,1.0,tablespoon,14.7868,mL
+vanilla extract,15.0,ml,15.0,mL
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+eight slices brioche,1.0,,,
+orange juice from,60.0,ml,60.0,mL
+vanilla extract,0.25,teaspoon,1.23223,mL
+orange marmalade,0.5,cup,118.294,mL
+almond cream,1.0,,,
+sliced almond,57.0,g,57.0,g
 unsalted butter,15.0,g,15.0,g
 large egg,4.0,,,
 kosher salt and freshly ground black pepper,1.0,,,
@@ -25032,14 +25509,19 @@ clove,0.25,teaspoon,1.23223,mL
 black pepper,0.25,teaspoon,1.23223,mL
 roasted,1.0,cup,236.588,mL
 walnut halve,0.5,cup,118.294,mL
-jersey royal potatoe,0.5,pound,226.796,g
-sugar snap pea,0.5,pound,226.796,g
-scallion,7.0,,,
-fresh thyme,1.0,teaspoon,4.92892,mL
-olive oil,1.0,tablespoon,14.7868,mL
-duck leg,2.0,,,
-herbes de provence,1.0,,,
-salt and pepper,1.0,,,
+extra virgin olive oil,2.0,tablespoon,29.5736,mL
+bulk sweet or hot italian sausage,340.0,g,340.0,g
+thinly sliced fresh mushroom,140.0,g,140.0,g
+small red onion,170.0,g,170.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+drained and chopped sundried tomatoes in oil,85.0,g,85.0,g
+medium garlic clove,3.0,,,
+fresh baby spinach,140.0,g,140.0,g
+shredded gouda or cheddar cheese,170.0,g,170.0,g
+large egg,10.0,,,
+sour cream or plain,80.0,ml,80.0,mL
+half and half or whole milk,360.0,ml,360.0,mL
+dijon mustard,15.0,ml,15.0,mL
 medium stalked asparagu,0.75,pound,340.19399999999996,g
 chopped fresh rosemary,0.5,teaspoon,2.46446,mL
 clove garlic,1.0,,,
@@ -31702,6 +32184,29 @@ sheet frozen puff pastry,0.5,pound,226.796,g
 spreadable cream cheese,1.0,cup,236.588,mL
 guava paste from,4.0,ounce,113.398,g
 powdered sugar,1.0,,,
+for the beef and broth,1.8,kg,1800.0,g
+kosher salt,1.0,,,
+whole black peppercorn,10.0,,,
+bay leave,2.0,,,
+medium yellow onion,225.0,g,225.0,g
+whole leek,225.0,g,225.0,g
+celery rib,4.0,,,
+medium carrot,140.0,g,140.0,g
+whole celery root,454.0,g,454.0,g
+head garlic,1.0,,,
+kaiser roll,128.0,g,128.0,g
+warm broth from beef above,354.0,ml,354.0,mL
+kosher salt and freshly ground black pepper,1.0,,,
+freshly grated horseradish root,2.0,tablespoon,29.5736,mL
+sour cream,30.0,g,30.0,g
+sour cream,225.0,g,225.0,g
+fresh chive,20.0,g,20.0,g
+kosher salt and freshly ground black pepper,1.0,,,
+milk,1.0,,,
+granny smith apple,1.0,,,
+freshly grated horseradish root,2.0,tablespoon,29.5736,mL
+fresh lemon juice,10.0,ml,10.0,mL
+kosher salt,1.0,,,
 unsalted butter,1.0,,,
 guinness extra stout beer,240.0,ml,240.0,mL
 unsweetened natural cocoa powder,65.0,g,65.0,g
@@ -34170,12 +34675,42 @@ g lard or beef suet,180.0,g,180.0,g
 water,180.0,ml,180.0,mL
 to,1.0,,,
 salt and butter,1.0,,,
+g cake flour,388.0,g,388.0,g
+cornstarch,2.0,tablespoon,29.5736,mL
+baking powder,2.0,teaspoon,9.85784,mL
+diamond crystal kosher salt,4.0,g,4.0,g
+baking soda,0.5,teaspoon,2.46446,mL
+g sugar,454.0,g,454.0,g
+g unsalted butter,110.0,g,110.0,g
+g canola oil,100.0,g,100.0,g
+whole eggs plu,2.0,,,
+imitation vanilla extract or vanilla flavor,22.0,ml,22.0,mL
+yellow food coloring,2.0,drop,0.1026858,mL
+g buttermilk,115.0,g,115.0,g
+rainbow confetti sprinkle,0.25,cup,59.147,mL
+batch stella park,0.5,cup,118.294,mL
+rainbow confetti sprinkle,0.5,cup,118.294,mL
 asparagu,454.0,g,454.0,g
 kosher salt,1.0,,,
 dry couscou,510.0,g,510.0,g
 cold or room temperature homemade chicken or vegetable stock or store bought low sodium chicken or vegetable broth or water,360.0,g,360.0,g
 kosher salt,0.5,teaspoon,2.46446,mL
 olive oil or melted butter,45.0,ml,45.0,mL
+rack st,1350.0,g,1350.0,g
+diamond crystal kosher salt,9.0,g,9.0,g
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+medium yellow onion,226.0,g,226.0,g
+medium carrot,170.0,g,170.0,g
+cloves garlic,3.0,,,
+sprigs fresh thyme,3.0,,,
+sprig fresh rosemary,1.0,,,
+dried bay leaf,1.0,,,
+homemade or store bought passata di pomodoro,480.0,ml,480.0,mL
+homemade chicken stock,240.0,ml,240.0,mL
+dry red wine,120.0,ml,120.0,mL
+tomato paste,60.0,ml,60.0,mL
+extra virgin olive oil,15.0,ml,15.0,mL
+homemade fresh pasta dough,450.0,g,450.0,g
 cracked freekeh,170.0,g,170.0,g
 ghee,30.0,ml,30.0,mL
 medium yellow onion,112.0,g,112.0,g
@@ -34514,6 +35049,13 @@ vanilla extract,1.0,teaspoon,4.92892,mL
 cinnamon,0.5,teaspoon,2.46446,mL
 freshly grated nutmeg,0.25,teaspoon,1.23223,mL
 zest of one lemon,1.0,,,
+creme fraiche,4.0,tablespoon,59.1472,mL
+dry white wine,4.0,tablespoon,59.1472,mL
+dijon mustard,2.0,tablespoon,29.5736,mL
+whole grain mustard,2.0,tablespoon,29.5736,mL
+bunches asparagu,2.0,,,
+kosher salt and freshly ground black pepper,1.0,,,
+boneless skinless salmon filet,6.0,ounce,170.09699999999998,g
 salt,0.75,teaspoon,3.69669,mL
 ice water,6.0,tablespoon,88.7208,mL
 all purpose flour,0.25,cup,59.147,mL
@@ -35212,6 +35754,21 @@ cinnamon,0.5,teaspoon,2.46446,mL
 nutmeg,0.25,teaspoon,1.23223,mL
 egg,1.0,,,
 old fashioned oat,1.0,,,
+unrefined coconut oil,45.0,ml,45.0,mL
+medium parsnip,142.0,g,142.0,g
+large yellow or white onion,142.0,g,142.0,g
+galangal or ginger,30.0,g,30.0,g
+chopped fresh cilantro leaves and tender stem,10.0,g,10.0,g
+large cloves garlic,3.0,,,
+jalapeno pepper,25.0,g,25.0,g
+cans full fat coconut milk,13.5,ounce,382.71825,g
+homemade chicken stock or store bought unsalted chicken or vegetable broth,300.0,ml,300.0,mL
+lemongrass stalk,10.0,g,10.0,g
+fresh,2.0,,,
+diamond crystal kosher salt,0.5,g,0.5,g
+fresh cilantro leave,1.0,,,
+chopped toasted cashew,1.0,,,
+lime wedge,1.0,,,
 kosher salt,0.5,cup,118.294,mL
 cold water,2.0,quart,1892.706,mL
 three pound chicken,1.0,,,
@@ -38179,6 +38736,21 @@ good quality fresh ricotta,454.0,g,454.0,g
 fresh mozzarella,140.0,g,140.0,g
 ricotta salata,85.0,g,85.0,g
 grated parmigiano reggiano,1.0,,,
+extra virgin olive oil,15.0,ml,15.0,mL
+mild italian sausage,453.0,g,453.0,g
+medium yellow onion,225.0,g,225.0,g
+medium cloves garlic,6.0,,,
+tomato paste,15.0,ml,15.0,mL
+italian seasoning blend,2.0,teaspoon,9.85784,mL
+crushed red pepper flake,0.25,teaspoon,1.23223,mL
+can crushed tomatoe,794.0,g,794.0,g
+cans butterbean,454.0,g,454.0,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+whole milk ricotta cheese,113.0,g,113.0,g
+shredded low moisture mozzarella cheese,170.0,g,170.0,g
+grated parmigiano reggiano cheese,30.0,g,30.0,g
+fresh basil leaves for garnish,1.0,,,
+crusty bread for serving,1.0,,,
 unsalted butter,60.0,g,60.0,g
 all purpose flour,35.0,g,35.0,g
 whole milk,700.0,ml,700.0000000000001,mL
@@ -39618,19 +40190,19 @@ ears fresh corn,6.0,,,
 unpeeled,2.0,pound,907.184,g
 fresh crawfish,2.0,pound,907.184,g
 cocktail sauce,1.0,,,
-bone in,680.0,g,680.0,g
-kosher salt and freshly ground black pepper,1.0,,,
-neutral oil,45.0,ml,45.0,mL
-medium yellow onion,225.0,g,225.0,g
-to,40.0,g,40.0,g
-all purpose flour,16.0,g,16.0,g
-homemade or low sodium,1.0,l,1000.0,mL
-garlic powder,1.0,teaspoon,4.92892,mL
-onion powder,0.5,teaspoon,2.46446,mL
-ground dried sage,0.25,teaspoon,1.23223,mL
-ground dried oregano,0.25,teaspoon,1.23223,mL
-smoked paprika,0.25,teaspoon,1.23223,mL
-cooked rice,1.0,,,
+slices bacon,140.0,g,140.0,g
+unsalted butter,28.0,g,28.0,g
+caraway seed,0.75,teaspoon,3.69669,mL
+medium yellow onion,113.0,g,113.0,g
+large cloves garlic,2.0,,,
+diamond crystal kosher salt,6.0,g,6.0,g
+medium tart apple,300.0,g,300.0,g
+medium red cabbage,652.0,g,652.0,g
+balsamic vinegar,30.0,ml,30.0,mL
+unsweetened apple juice,240.0,ml,240.0,mL
+unsalted homemade or store bought chicken stock,240.0,ml,240.0,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+finely chopped parsley,1.0,,,
 gin,1.0,ounce,28.3495,g
 campari,0.5,ounce,14.17475,g
 cointreau,0.5,ounce,14.17475,g
@@ -39906,6 +40478,17 @@ loosely packed cups picked parsley leave,2.0,,,
 sunflower seed,0.5,cup,118.294,mL
 small heads frisee lettuce,2.0,,,
 small head radicchio,1.0,,,
+medium yellow onion,226.0,g,226.0,g
+olive oil,90.0,ml,90.0,mL
+diamond crystal kosher salt,9.0,g,9.0,g
+cloves garlic,2.0,,,
+dried oregano,3.0,g,3.0,g
+tomato paste,16.0,g,16.0,g
+white miso paste,32.0,g,32.0,g
+medium or long grain brown rice,180.0,g,180.0,g
+homemade chicken or vegetable stock or store bought low sodium chicken or vegetable broth,480.0,ml,480.0,mL
+mature spinach or similar dark green,14.0,ounce,396.893,g
+lemon wedges for garnish,1.0,,,
 quinoa,1.0,cup,236.588,mL
 grape tomatoe,1.0,pint,473.176,mL
 large cucumber,1.0,,,
@@ -40454,6 +41037,26 @@ star anise,6.0,,,
 two,1.0,,,
 loose leaf tea,40.0,g,40.0,g
 large egg,12.0,,,
+g shredded sweetened coconut,300.0,g,300.0,g
+g pecan halve,227.0,g,227.0,g
+can unsweetened full fat coconut milk,14.0,ounce,396.893,g
+g light brown sugar,319.0,g,319.0,g
+g diamond crystal kosher salt,3.0,g,3.0,g
+large egg yolk,5.0,,,
+g unsalted butter,170.0,g,170.0,g
+vanilla extract,15.0,ml,15.0,mL
+g baker,113.0,g,113.0,g
+boiling water,120.0,ml,120.0,mL
+g all purpose flour,256.0,g,256.0,g
+g natural cocoa,21.0,g,21.0,g
+baking soda,1.0,teaspoon,4.92892,mL
+g diamond crystal kosher salt,3.0,g,3.0,g
+buttermilk,240.0,ml,240.0,mL
+vanilla extract,10.0,ml,10.0,mL
+g unsalted butter,170.0,g,170.0,g
+g granulated sugar,198.0,g,198.0,g
+g light brown sugar,107.0,g,107.0,g
+large egg,4.0,,,
 cans good quality whole tomatoe,30.0,oz,850.485,g
 extra virgin olive oil,0.25,cup,59.147,mL
 medium yellow onion,1.0,,,
@@ -41495,6 +42098,20 @@ medium yellow onion,1.0,,,
 freshly ground black pepper,1.0,,,
 mexican hot sauce,1.0,,,
 refried beans and sliced avocado,1.0,,,
+cooking spray,1.0,,,
+all purpose flour,260.0,g,260.0,g
+baking powder,0.75,teaspoon,3.69669,mL
+diamond crystal kosher salt,3.0,g,3.0,g
+mashed ripe banana,0.5,cup,118.294,mL
+plu,0.5,cup,118.294,mL
+vanilla extract,7.0,ml,7.0,mL
+plu,0.5,teaspoon,2.46446,mL
+unrefined coconut oil,100.0,g,100.0,g
+granulated sugar,298.0,g,298.0,g
+large egg,2.0,,,
+semi sweet chocolate,6.0,ounce,170.09699999999998,g
+sweetened shredded coconut,64.0,g,64.0,g
+light corn syrup,15.0,ml,15.0,mL
 light corn syrup,1.0,cup,236.588,mL
 filtered or bottled water,1.0,cup,236.588,mL
 black tea,6.0,tablespoon,88.7208,mL
@@ -42702,6 +43319,59 @@ recipe grilled naan or store bought flatbread heated on grill or in a dry skille
 a lime,0.5,,,
 vodka,2.0,ounce,56.699,g
 to chilled ginger beer,6.0,ounce,170.09699999999998,g
+slices white sandwich bread,4.0,,,
+unsalted butter,28.0,g,28.0,g
+four,1.0,,,
+half and half,2.0,tablespoon,29.5736,mL
+half and half,30.0,ml,30.0,mL
+kosher salt,0.125,teaspoon,0.616115,mL
+large egg,3.0,,,
+vegetable oil,0.5,tablespoon,7.3934,mL
+homemade chicken stock or store bought low sodium chicken broth,680.0,g,680.0,g
+packets sazon sin achiote seasoning,5.0,g,5.0,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+ground cumin,1.0,teaspoon,4.92892,mL
+ground coriander,0.75,teaspoon,3.69669,mL
+dried oregano,0.5,teaspoon,2.46446,mL
+onion powder,0.5,teaspoon,2.46446,mL
+garlic powder,0.5,teaspoon,2.46446,mL
+cans great northern bean,439.0,g,439.0,g
+cans mild diced green chile,113.0,g,113.0,g
+can hot diced green chile,113.0,g,113.0,g
+bone in,136.0,kg,136000.0,g
+finely chopped cilantro tender stems and leave,2.0,tablespoon,29.5736,mL
+fresh lime juice from,30.0,ml,30.0,mL
+fish sauce,1.0,teaspoon,4.92892,mL
+shredded sharp white cheddar or monterey jack cheese,1.0,,,
+sour cream,1.0,,,
+tortilla chip,1.0,,,
+pickled red onion,1.0,,,
+peeled and deveined shrimp,450.0,g,450.0,g
+kosher salt,2.0,g,2.0,g
+baking soda,0.25,teaspoon,1.23223,mL
+medium shallot,40.0,g,40.0,g
+grated lemon zest,1.0,teaspoon,4.92892,mL
+fresh juice from,45.0,ml,45.0,mL
+medium celery rib,45.0,g,45.0,g
+sour cream,100.0,g,100.0,g
+mayonnaise,100.0,g,100.0,g
+minced fresh parsley leaves and tender stem,3.0,g,3.0,g
+minced fresh dill,2.0,g,2.0,g
+minced chive,2.0,g,2.0,g
+drained preserved horseradish,10.0,ml,10.0,mL
+ground coriander seed,2.0,g,2.0,g
+freshly ground black pepper,1.0,,,
+medium yellow onion,226.0,g,226.0,g
+olive oil,90.0,ml,90.0,mL
+diamond crystal kosher salt,9.0,g,9.0,g
+cloves garlic,2.0,,,
+dried oregano,3.0,g,3.0,g
+tomato paste,16.0,g,16.0,g
+white miso paste,32.0,g,32.0,g
+medium or long grain brown rice,180.0,g,180.0,g
+homemade chicken or vegetable stock or store bought low sodium chicken or vegetable broth,480.0,ml,480.0,mL
+mature spinach or similar dark green,14.0,ounce,396.893,g
+lemon wedges for garnish,1.0,,,
 booker,0.5,ounce,14.17475,g
 punt e me,0.5,ounce,14.17475,g
 zeppelin bend straight whiskey or unpeated scotch,2.0,ounce,56.699,g
@@ -42801,6 +43471,21 @@ homemade chicken stock or low sodium store bought broth,60.0,ml,60.0,mL
 four,1.0,,,
 sumac,1.0,,,
 pine nuts and,70.0,g,70.0,g
+small red onion,2.0,ounce,56.699,g
+apple cider vinegar,30.0,ml,30.0,mL
+water,30.0,ml,30.0,mL
+slices thick cut bacon,6.0,,,
+fresh sweet peas or thawed frozen pea,453.0,g,453.0,g
+mayonnaise,75.0,ml,75.0,mL
+sour cream,43.0,ml,43.0,mL
+clove garlic,1.0,,,
+honey,1.0,teaspoon,4.92892,mL
+diamond crystal kosher salt,0.75,teaspoon,3.69669,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+thinly sliced chive,1.0,tablespoon,14.7868,mL
+minced fresh dill,1.0,tablespoon,14.7868,mL
+grated lemon zest,1.0,teaspoon,4.92892,mL
+sharp cheddar cheese,85.0,g,85.0,g
 chopped mixed green and black olive,0.5,cup,118.294,mL
 chopped caper,1.0,tablespoon,14.7868,mL
 chopped giardiniera,3.0,tablespoon,44.3604,mL
@@ -51594,15 +52279,20 @@ granulated sugar,100.0,g,100.0,g
 dried bay leaves black peppercorn,2.0,teaspoon,9.85784,mL
 black peppercorn,2.0,teaspoon,9.85784,mL
 diamond crystal kosher salt,2.0,teaspoon,9.85784,mL
-unseasoned rice wine vinegar,0.75,cup,177.441,mL
-water,0.75,cup,177.441,mL
-granulated sugar,0.25,cup,59.147,mL
-pickling salt,1.0,teaspoon,4.92892,mL
-coriander seed,0.5,teaspoon,2.46446,mL
-black peppercorn,0.5,teaspoon,2.46446,mL
-red chili flake,0.125,teaspoon,0.616115,mL
-bay leaf,1.0,,,
-ramp,1.0,pound,453.592,g
+white wine vinegar,90.0,ml,90.0,mL
+plu,18.0,g,18.0,g
+plu,2.0,tablespoon,29.5736,mL
+russet potatoe,1.4,kg,1400.0,g
+large egg,6.0,,,
+dijon mustard,15.0,ml,15.0,mL
+whole grain mustard,15.0,ml,15.0,mL
+neutral oil such as canola,240.0,ml,240.0,mL
+smoked paprika,0.5,teaspoon,2.46446,mL
+hot sauce,0.5,teaspoon,2.46446,mL
+freshly ground black pepper,0.25,teaspoon,1.23223,mL
+chopped cornichon,28.0,g,28.0,g
+finely chopped fresh chive,0.25,cup,59.147,mL
+finely chopped fresh flat leaf parsley,2.0,tablespoon,29.5736,mL
 red wine vinegar,0.5,cup,118.294,mL
 water,0.5,cup,118.294,mL
 packed light brown sugar,0.5,cup,118.294,mL
@@ -52176,6 +52866,26 @@ a bundle of thyme,1.0,,,
 a handful of peppercorn,1.0,,,
 bottle sercial madeira,0.5,,,
 enough chicken stock to cover the trotter,1.0,,,
+dried chickpea,95.0,g,95.0,g
+diamond crystal kosher salt,15.0,g,15.0,g
+baking soda,0.25,teaspoon,1.23223,mL
+extra virgin olive oil,15.0,ml,15.0,mL
+ghee,15.0,ml,15.0,mL
+boneless lamb leg or shoulder,450.0,g,450.0,g
+medium yellow onion,227.0,g,227.0,g
+tomato paste,15.0,ml,15.0,mL
+ground coriander,0.5,teaspoon,2.46446,mL
+ground ginger,0.5,teaspoon,2.46446,mL
+paprika,0.5,teaspoon,2.46446,mL
+dried mint,0.25,teaspoon,1.23223,mL
+ground cinnamon,1.0,teaspoon,4.92892,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+medium tomatoe,227.0,g,227.0,g
+chopped cilantro,28.0,g,28.0,g
+cracked freekeh,85.0,g,85.0,g
+water,960.0,ml,960.0,mL
+serrano pepper,15.0,g,15.0,g
+lemon wedge,1.0,,,
 of tap water,6.0,gallon,22712.46,mL
 light liquid malt extract,6.0,pound,2721.5519999999997,g
 carared malt,1.0,pound,453.592,g
@@ -52585,6 +53295,18 @@ elderflower liqueur or water,55.0,g,55.0,g
 diamond crystal kosher salt,3.0,g,3.0,g
 baking soda,0.25,teaspoon,1.23223,mL
 recipe strawberry whipped cream or brown sugar whipped cream,1.0,,,
+g granulated sugar,149.0,g,149.0,g
+g white rice flour,100.0,g,100.0,g
+g ground caraway,7.0,g,7.0,g
+g ground cinnamon,7.0,g,7.0,g
+g anise seed,3.0,g,3.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+water,950.0,ml,950.0000000000001,mL
+g unsweetened finely shredded coconut,25.0,g,25.0,g
+g untoasted pistachio,30.0,g,30.0,g
+g untoasted walnut,25.0,g,25.0,g
+g blanched,18.0,g,18.0,g
+g untoasted pine nut,8.0,g,8.0,g
 sugar,2.0,cup,473.176,mL
 pomona,4.0,teaspoon,19.71568,mL
 rhubarb,2.0,pound,907.184,g
@@ -52659,6 +53381,17 @@ steel cut oat,180.0,g,180.0,g
 water,710.0,ml,710.0,mL
 pinch kosher salt,1.0,,,
 topping,1.0,,,
+unsalted butter,28.0,g,28.0,g
+white miso paste,20.0,g,20.0,g
+clove garlic,1.0,,,
+tap water,360.0,ml,360.0,mL
+reduced sodium soy sauce,15.0,ml,15.0,mL
+package,85.0,g,85.0,g
+medium baby bok choy,60.0,g,60.0,g
+chili crisp,0.5,teaspoon,2.46446,mL
+light brown sugar,0.5,teaspoon,2.46446,mL
+soft boiled egg for serving,1.0,,,
+sliced scallions for serving,1.0,,,
 rice krispie,165.0,g,165.0,g
 nonstick cooking spray,1.0,,,
 unsalted butter,56.0,g,56.0,g
@@ -53730,12 +54463,18 @@ fresh carrot juice,0.5,quart,473.1765,mL
 chopped parsley,0.25,cup,59.147,mL
 toasted pumpkin or squash seed,0.25,cup,59.147,mL
 toasted crouton,0.25,cup,59.147,mL
-whole strawberrie,910.0,g,910.0,g
-plain or lightly toasted sugar,100.0,g,100.0,g
-diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
-freshly squeezed lemon juice,15.0,g,15.0,g
-empty vanilla pod,1.0,drop,0.0513429,mL
-rose flower water,1.0,ml,1.0,mL
+medium head cauliflower,680.0,g,680.0,g
+extra virgin olive oil,30.0,ml,30.0,mL
+kosher salt to taste,1.0,,,
+orecchiette pasta,227.0,g,227.0,g
+pancetta,4.0,ounce,113.398,g
+lemon zest plu,30.0,ml,30.0,mL
+cloves garlic,3.0,,,
+red pepper flake,0.25,teaspoon,1.23223,mL
+drained caper,28.0,g,28.0,g
+unsalted butter,42.0,g,42.0,g
+finely grated pecorino romano cheese,20.0,g,20.0,g
+finely chopped italian parsley,0.25,cup,59.147,mL
 sweet potato,4.0,pound,1814.368,g
 vegetable,6.0,tablespoon,88.7208,mL
 kosher salt,1.0,,,
@@ -55765,6 +56504,16 @@ fresh cilantro leave,1.0,,,
 lime wedge,1.0,,,
 soft boiled egg,2.0,,,
 plain full fat yogurt,1.0,,,
+extra virgin olive oil,30.0,ml,30.0,mL
+medium yellow onion,227.0,g,227.0,g
+cloves garlic,3.0,,,
+cans chickpea,425.0,g,425.0,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+homemade vegetable stock or store bought low sodium vegetable broth,946.0,ml,946.0000000000001,mL
+tahini,75.0,ml,75.0,mL
+lemon zest plu,37.0,ml,37.0,mL
+chopped fresh dill,2.0,tablespoon,29.5736,mL
+ground sumac,1.0,,,
 bunches scallion,2.0,,,
 very fresh dry packed sea scallop,1.0,pound,453.592,g
 sea or kosher salt,1.0,,,
@@ -56907,6 +57656,14 @@ gochujang,15.0,ml,15.0,mL
 rice vinegar,15.0,ml,15.0,mL
 freshly ground black pepper,0.25,teaspoon,1.23223,mL
 kosher salt,0.125,teaspoon,0.616115,mL
+granulated sugar,400.0,g,400.0,g
+water,240.0,ml,240.0,mL
+fresh lemon juice,5.0,ml,5.0,mL
+orange blossom water,0.5,teaspoon,2.46446,mL
+shelled raw unsalted pistachio,354.0,g,354.0,g
+unsalted butter,226.0,g,226.0,g
+granulated sugar,30.0,g,30.0,g
+phyllo dough,454.0,g,454.0,g
 large bunch flat leaf parsley,57.0,g,57.0,g
 large bunch cilantro,57.0,g,57.0,g
 lightly packed fresh oregano,15.0,g,15.0,g
@@ -58368,6 +59125,18 @@ scallion,3.0,,,
 crumbled feta cheese,0.5,cup,118.294,mL
 freshly squeezed juice from,2.0,tablespoon,29.5736,mL
 chopped fresh basil,0.5,cup,118.294,mL
+cooking spray,1.0,,,
+guinness extra stout beer,355.0,ml,355.0,mL
+all purpose flour,128.0,g,128.0,g
+dutch process cocoa powder,28.0,g,28.0,g
+baking powder,0.5,teaspoon,2.46446,mL
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+bittersweet chocolate,228.0,g,228.0,g
+unsalted butter,113.0,g,113.0,g
+packed light brown sugar,298.0,g,298.0,g
+large egg,3.0,,,
+vanilla extract,5.0,ml,5.0,mL
+coffee ice cream for serving,1.0,,,
 skirt steak,0.75,pound,340.19399999999996,g
 kosher salt and freshly ground black pepper,1.0,,,
 vegetable or canola oil,6.0,tablespoon,88.7208,mL
@@ -58656,6 +59425,21 @@ minced fresh sage leave,0.25,cup,59.147,mL
 low sodium chicken or turkey broth,720.0,ml,720.0,mL
 whole egg,3.0,,,
 minced parsley leave,0.25,cup,59.147,mL
+tomatillo,453.0,g,453.0,g
+poblano chile,2.0,,,
+small onion,170.0,g,170.0,g
+serrano or jalapeno chile,2.0,,,
+fresh cilantro leaves and tender stem,1.0,cup,236.588,mL
+neutral oil,3.0,tablespoon,44.3604,mL
+medium cloves garlic,15.0,g,15.0,g
+diamond crystal kosher salt,2.0,teaspoon,9.85784,mL
+dried oregano,1.0,teaspoon,4.92892,mL
+freshly ground black pepper,0.5,teaspoon,2.46446,mL
+ground coriander,0.5,teaspoon,2.46446,mL
+boneless skinless chicken thigh,1.36,kg,1360.0,g
+freshly squeezed lime juice from,30.0,ml,30.0,mL
+to,12.0,,,
+topping,1.0,,,
 stalks lemongra,4.0,,,
 medium shallot,3.0,,,
 medium cloves garlic,6.0,,,
@@ -62026,6 +62810,11 @@ hickory flavored liquid smoke,9.0,drop,0.46208609999999994,mL
 sodium citrate,9.0,g,9.0,g
 grated romano cheese,2.0,tablespoon,29.5736,mL
 dried italian oregano,0.5,teaspoon,2.46446,mL
+g all purpose flour,240.0,g,240.0,g
+g whole wheat flour,44.0,g,44.0,g
+diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
+plu,120.0,ml,120.0,mL
+plu,30.0,ml,30.0,mL
 unsalted butter,0.5,cup,118.294,mL
 semi sweet chocolate chips or,2.0,cup,473.176,mL
 vanilla extract,1.0,teaspoon,4.92892,mL
@@ -63376,6 +64165,18 @@ strawberrie,300.0,g,300.0,g
 up to sugar,100.0,g,100.0,g
 ground fennel seed,0.5,teaspoon,2.46446,mL
 pinch kosher salt,1.0,,,
+all purpose flour,118.0,g,118.0,g
+cold unsalted butter,115.0,g,115.0,g
+cold cream cheese,115.0,g,115.0,g
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+walnut,0.25,ounce,7.087375,g
+plu,2.0,tablespoon,29.5736,mL
+clover or wildflower honey,15.0,ml,15.0,mL
+freshly squeezed orange or lemon juice,15.0,ml,15.0,mL
+ground cinnamon,0.75,teaspoon,3.69669,mL
+freshly grated nutmeg,0.125,teaspoon,0.616115,mL
+fresh bread crumb,2.0,tablespoon,29.5736,mL
+egg yolk whisked with cold water,5.0,ml,5.0,mL
 light brown sugar,140.0,g,140.0,g
 whole wheat flour,105.0,g,105.0,g
 old fashioned rolled oat,115.0,g,115.0,g
@@ -65022,6 +65823,20 @@ masa harina,361.0,g,361.0,g
 baking powder,6.0,g,6.0,g
 diamond crystal kosher salt,0.5,teaspoon,2.46446,mL
 homemade chicken,475.0,ml,475.00000000000006,mL
+white wine vinegar,90.0,ml,90.0,mL
+plu,18.0,g,18.0,g
+plu,2.0,tablespoon,29.5736,mL
+russet potatoe,1.4,kg,1400.0,g
+large egg,6.0,,,
+dijon mustard,15.0,ml,15.0,mL
+whole grain mustard,15.0,ml,15.0,mL
+neutral oil such as canola,240.0,ml,240.0,mL
+smoked paprika,0.5,teaspoon,2.46446,mL
+hot sauce,0.5,teaspoon,2.46446,mL
+freshly ground black pepper,0.25,teaspoon,1.23223,mL
+chopped cornichon,28.0,g,28.0,g
+finely chopped fresh chive,0.25,cup,59.147,mL
+finely chopped fresh flat leaf parsley,2.0,tablespoon,29.5736,mL
 powdered gelatin,0.5,teaspoon,2.46446,mL
 pieces palm sugar,120.0,g,120.0,g
 tamarind concentrate,40.0,g,40.0,g
@@ -65224,6 +66039,25 @@ ice cream,500.0,ml,500.0,mL
 bittersweet or semisweet chocolate,170.0,g,170.0,g
 unsalted butter,85.0,g,85.0,g
 light corn syrup,0.5,tablespoon,7.3934,mL
+vegetable oil,120.0,ml,120.0,mL
+all purpose flour,290.0,g,290.0,g
+baking powder,15.0,g,15.0,g
+dutch process cocoa powder,40.0,g,40.0,g
+whole milk,120.0,ml,120.0,mL
+instant espresso powder,10.0,g,10.0,g
+large egg,350.0,g,350.0,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+granulated sugar,300.0,g,300.0,g
+heavy cream,240.0,ml,240.0,mL
+one can evaporated milk,12.0,ounce,340.19399999999996,g
+one can sweetened condensed milk,14.0,ounce,396.893,g
+instant espresso powder,2.0,teaspoon,9.85784,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+heavy cream,355.0,ml,355.0,mL
+confectioner,35.0,g,35.0,g
+dutch process cocoa powder,0.5,teaspoon,2.46446,mL
+diamond crystal kosher salt,0.125,teaspoon,0.616115,mL
+ground cinnamon,1.0,teaspoon,4.92892,mL
 button mushroom,570.0,g,570.0,g
 extra virgin olive oil,30.0,ml,30.0,mL
 sprigs thyme,12.0,,,
@@ -65659,6 +66493,16 @@ recipe thai sticky rice,1.0,,,
 recipe thai dried chili vinegar dipping sauce,1.0,,,
 thai toasted rice powder,1.0,,,
 fresh thai chilie,1.0,,,
+yellow or gold potatoe,454.0,g,454.0,g
+all purpose flour,185.0,g,185.0,g
+large egg yolk,3.0,,,
+unsalted butter,28.0,g,28.0,g
+kosher salt,0.5,teaspoon,2.46446,mL
+poppy seed,55.0,g,55.0,g
+superfine sugar,25.0,g,25.0,g
+unsalted butter,84.0,g,84.0,g
+scraped seeds of,1.0,,,
+large pinch kosher salt,1.0,,,
 boneless pork loin or boneless skinless pork shoulder,227.0,g,227.0,g
 plu,25.0,ml,25.0,mL
 freshly ground white pepper,0.25,teaspoon,1.23223,mL
@@ -66479,6 +67323,16 @@ minced fresh parsley leave,3.0,tablespoon,44.3604,mL
 juice and,1.0,tablespoon,14.7868,mL
 additional homemade mayonnaise for serving,1.0,,,
 loaf rustic sourdough bread,1.0,,,
+extra virgin olive oil,30.0,ml,30.0,mL
+medium yellow onion,227.0,g,227.0,g
+cloves garlic,3.0,,,
+cans chickpea,425.0,g,425.0,g
+diamond crystal kosher salt,1.0,teaspoon,4.92892,mL
+homemade vegetable stock or store bought low sodium vegetable broth,946.0,ml,946.0000000000001,mL
+tahini,75.0,ml,75.0,mL
+lemon zest plu,37.0,ml,37.0,mL
+chopped fresh dill,2.0,tablespoon,29.5736,mL
+ground sumac,1.0,,,
 kosher salt,1.0,,,
 baking soda,4.0,g,4.0,g
 russet or yukon gold potatoe,2.0,kg,2000.0,g
@@ -67980,6 +68834,19 @@ egg white,2.0,,,
 sugar,0.25,cup,59.147,mL
 vanilla extract,0.5,teaspoon,2.46446,mL
 salt,0.125,teaspoon,0.616115,mL
+lean ground beef,454.0,g,454.0,g
+water,1.65,l,1650.0,mL
+medium lemon,120.0,g,120.0,g
+medium yellow onion,226.0,g,226.0,g
+stalks celery,150.0,g,150.0,g
+diamond crystal kosher salt,2.0,teaspoon,9.85784,mL
+pickling spice,6.0,g,6.0,g
+bottle chili sauce,340.0,g,340.0,g
+worcestershire sauce,30.0,ml,30.0,mL
+all purpose flour,30.0,g,30.0,g
+dry sherry,60.0,ml,60.0,mL
+hard boiled egg,2.0,,,
+oyster crackers and hot sauce,1.0,,,
 large egg,3.0,,,
 all purpose flour,113.0,g,113.0,g
 whole milk,135.0,g,135.0,g
@@ -70695,6 +71562,7 @@ lard,30.0,g,30.0,g
 yellow onion,1.4,kg,1400.0,g
 baking soda,0.25,teaspoon,1.23223,mL
 medium cloves garlic,6.0,,,
+tomato paste,1.0,tablespoon,14.7868,mL
 sweet hungarian paprika,20.0,g,20.0,g
 dried marjoram,2.0,teaspoon,9.85784,mL
 ground caraway seed,1.0,teaspoon,4.92892,mL
@@ -71231,6 +72099,14 @@ fresh dill,2.0,tablespoon,29.5736,mL
 chopped shallot,2.0,tablespoon,29.5736,mL
 salt,0.5,teaspoon,2.46446,mL
 freshly ground black pepper,1.0,teaspoon,4.92892,mL
+bone in,8.0,ounce,226.796,g
+spanish chorizo,56.0,g,56.0,g
+salt and pepper to taste,1.0,,,
+medium cloves garlic,10.0,g,10.0,g
+large bunch lacinato kale,340.0,g,340.0,g
+cherry tomatoe,170.0,g,170.0,g
+can cannellini bean,15.5,ounce,439.41724999999997,g
+low sodium chicken broth or water,80.0,ml,80.0,mL
 peanut oil,2.0,tablespoon,29.5736,mL
 medium cloves of garlic,1.0,tablespoon,14.7868,mL
 minced ginger,1.0,tablespoon,14.7868,mL
@@ -71315,6 +72191,18 @@ small red onion,1.0,,,
 bunch scallion,1.0,,,
 kosher salt,1.0,,,
 grated parmesan cheese,1.0,,,
+unsalted butter,28.0,g,28.0,g
+oyster mushrooms stems and cap,57.0,g,57.0,g
+cloves garlic,3.0,,,
+fresh thyme leave,2.0,teaspoon,9.85784,mL
+finely chopped canned chipotles in adobo,10.0,g,10.0,g
+dry white wine,45.0,ml,45.0,mL
+heavy cream,320.0,ml,320.0,mL
+gorgonzola cheese,71.0,g,71.0,g
+kosher salt,1.0,,,
+freshly ground black pepper,1.0,,,
+chopped fresh parsley leave,1.0,,,
+freshly grated nutmeg,1.0,,,
 one container full fat cottage cheese,16.0,ounce,453.592,g
 minced fresh parsley leaves and tender stems minced fresh dill minced chive,1.0,tablespoon,14.7868,mL
 minced fresh dill,1.0,tablespoon,14.7868,mL
@@ -71738,6 +72626,14 @@ grams brown rice flour,200.0,gram,200.0,g
 grams potato flour,100.0,gram,100.0,g
 grams milk powder,200.0,gram,200.0,g
 grams guar gum,20.0,gram,20.0,g
+g bread flour,255.0,g,255.0,g
+g whole wheat flour,198.0,g,198.0,g
+g diamond crystal kosher salt,3.0,g,3.0,g
+g instant yeast,3.0,g,3.0,g
+g room temperature water,226.0,g,226.0,g
+apple cider vinegar,15.0,ml,15.0,mL
+honey,15.0,ml,15.0,mL
+cooking oil spray,1.0,,,
 all purpose flour,110.0,g,110.0,g
 whole wheat flour,115.0,g,115.0,g
 sugar,15.0,g,15.0,g
