@@ -137,15 +137,11 @@ if __name__ == '__main__':
             this_recipe_summ = {key: this_recipe_dict[key] for key in recipe_summ_keep_keys if key in this_recipe_dict}
             all_recipe_summ_dicts.append(this_recipe_summ)
 
-
-
             ## Build recipe ingredient dicts
             if 'recipeIngredient' in this_recipe_dict.keys():
                 for this_ingredient in this_recipe_dict['recipeIngredient']:
                     this_ingredient_dict = {key: this_ingredient[key] for key in ingredient_keep_keys if key in this_ingredient}
                     all_ingredient_dicts.append(this_ingredient)
-
-
 
     ## Save basic page summary data to .json
     page_summ_dict = build_page_summary_dict(pre_processing_summary_dict, last_run_epoch)
@@ -153,6 +149,11 @@ if __name__ == '__main__':
 
     ## Use pandas to save list of recipe dicts to .csv
     recipe_df = pd.json_normalize(all_recipe_summ_dicts, errors = 'ignore')
+
+    ## Manually correct known errors
+    recipe_df = recipe_df.dropna(thresh = 3)
+    recipe_df['author'] = recipe_df['author'].fillna("[{'@type': 'Person', 'name': '', 'url': ''}]")
+
     recipe_df.to_csv(f'{dashboard_content_loc}/recipe_data.csv', index = False)
 
     ## Use pandas to save list of ingredient dicts to .csv

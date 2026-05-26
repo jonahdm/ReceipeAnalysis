@@ -35,7 +35,7 @@ def submit_gemini_menu_prompt(client: genai.Client, recipe_df: pd.DataFrame, use
     full_response = client.models.generate_content(
         model = model_type,
         config = genai.types.GenerateContentConfig(
-                system_instruction = [recipe_df.to_csv(),
+                system_instruction = [recipe_df.to_csv(sep='\t'),
                     'Use this csv file to build a menu based on the user submitted request. Use ONLY the list provided.',
                     'Unless otherwise specified assume that the meal should span at least two cuisines, have at least four courses, and have one or two drinks.',
                     'Prioritize complimentary themes and ingredients over using the same cuisine.',
@@ -70,7 +70,7 @@ def build(recipe_df : pd.DataFrame):
             ## Create columns for model selection and prompt submission
             modelSelectCol, userPromptCol, luckyPromptCol = st.columns(3)
 
-            model_select = modelSelectCol.selectbox(label = 'Gemini Model Selection', options = ['gemini-3.5-flash','gemini-3.1-flash-lite','gemini-2.5-pro'], label_visibility = 'collapsed')
+            model_select = modelSelectCol.selectbox(label = 'Gemini Model Selection', options = ['gemini-3.5-flash','gemini-3.1-flash-lite','gemini-2.5-flash','gemini-2.5-flash-lite'], label_visibility = 'collapsed')
             user_prompt_button = userPromptCol.button(label = 'Submit Prompt to Gemini', help = 'Submit your above prmopt to Gemini with the chosen model')
             lucky_prompt_button = luckyPromptCol.button(label = 'I\'m Feeling Lucky', help = 'Can\'t decide on a theme? Have the model come up with one!')
             

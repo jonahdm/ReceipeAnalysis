@@ -41,7 +41,7 @@ def build(page_summary_dict: dict, common_ingredient_df: pd.DataFrame, recipe_df
     col2.subheader(f'One serving of every recipe would produce more than {round(recipe_df['nutrition.calories.amount'].sum()):,} Calories')
     col2.text(f'(Enough to feed {(round(recipe_df['nutrition.calories.amount'].sum()/2000)):,} adults for one day)')
 
-    sum_recipe_seconds = sum(recipe_df['totalTime.minValue'].fillna(recipe_df['totalTime']).apply(lambda x: isodate.parse_duration(x).total_seconds()))
+    sum_recipe_seconds = sum(recipe_df['totalTime.minValue'].fillna(recipe_df['totalTime']).fillna('PT0M').apply(lambda x: isodate.parse_duration(x).total_seconds()))
     col2.subheader(f'And take over {timedelta(seconds = sum_recipe_seconds).days:,} days to make!')
 
     ## Write bottom line header

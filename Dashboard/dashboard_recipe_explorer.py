@@ -5,11 +5,10 @@ import streamlit as st
 from Dashboard import dashboard_general_functions as dgf
 
 def build(recipe_df: pd.DataFrame):
-
     ## Get unique lists from the recipe data. These are used to populate widget selections
-    unqiue_recipes = dgf.get_unique_list_from_list(recipe_df['name'].str.strip())
-    unique_categories = dgf.get_unique_list_of_lists(recipe_df['recipeCategory'].str.strip())
-    unique_cuisines = dgf.get_unique_list_of_lists(recipe_df['recipeCuisine'].str.strip())
+    unqiue_recipes = dgf.get_unique_list_from_list(recipe_df['name'].fillna('').str.strip())
+    unique_categories = dgf.get_unique_list_of_lists(recipe_df['recipeCategory'].fillna('').str.strip())
+    unique_cuisines = dgf.get_unique_list_of_lists(recipe_df['recipeCuisine'].fillna('').str.strip())
     unique_authors = dgf.get_unique_list_from_list([this_author['name'].strip() for authors in recipe_df['author'] for this_author in ast.literal_eval(authors)])
    
     ## Set up filters for table
@@ -20,7 +19,7 @@ def build(recipe_df: pd.DataFrame):
     name_select = col1.multiselect('By Recipe', unqiue_recipes)
     category_select = col2.multiselect('By Category', unique_categories)
     cuisine_select = col3.multiselect('By Cuisines', unique_cuisines)
-    author_select = col4.multiselect('By Author', unique_authors)
+    author_select = col4.multiselect('By Author', [author for author in unique_authors if author != ''])
     rating_select = col5.select_slider('By Min. Aggregate Rating', options = [x / 2 for x in range(0, 11)], value =  0)
 
     ## Build filterable recipe dataframe
