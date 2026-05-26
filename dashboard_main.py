@@ -3,7 +3,8 @@ import pandas as pd
 from pathlib import Path
 import streamlit as st
 
-from Dashboard import dashboard_home, dashboard_recipe_explorer, dashboard_menu_builder, dashboard_general_functions as dgf
+from Dashboard import dashboard_home, dashboard_recipe_explorer, dashboard_menu_builder, dashboard_menu_builder_ai
+from Dashboard import dashboard_general_functions as dgf
 
 st.set_page_config(layout="wide")
 
@@ -29,12 +30,14 @@ if __name__ == '__main__':
     ingredient_df = dgf.load_file(f'{dashboard_content_loc}/ingredient_data.csv')
 
     ## Build and populate navigation tabs for each page
-    home, recipe_explorer, menu_builder = st.tabs(['Home', 'Explore Recipes', 'Build Menus'])
+    home, recipe_explorer, menu_builder, menu_builder_ai = st.tabs(['Home', 'Explore Recipes', 'Build Menus', 'Build Menus - With AI!'])
     with home:
         dashboard_home.build(page_summary_dict, common_ingredient_df, recipe_df)
     with recipe_explorer:
         dashboard_recipe_explorer.build(recipe_df)
     with menu_builder:
         dashboard_menu_builder.build(recipe_df)
+    with menu_builder_ai:
+        dashboard_menu_builder_ai.build(recipe_df)
 
 

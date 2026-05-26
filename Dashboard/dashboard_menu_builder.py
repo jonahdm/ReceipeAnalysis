@@ -32,7 +32,6 @@ COURSE_DEFINITIONS = [
 def format_course_display(course_index: int) -> str:
     return COURSE_DEFINITIONS[course_index]['displayName']
 
-
 def build(recipe_df: pd.DataFrame):
     
     ## Intro header
