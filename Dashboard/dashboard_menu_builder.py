@@ -4,7 +4,7 @@ import streamlit as st
 from Dashboard import dashboard_general_functions as dgf
 
 ## TODO: Build this as a class in dashboard_general_functions
-COURSE_DEFINITIONS = [
+COURSE_DEFINITIONS = [ # This translates the various free-text entries in recipes to common course definitions.
     {'displayName': "Appetizer",
      'categories': ['Appetizer', 'Biscuit', 'Bread', 'Cornbread', 'Guacamole', 'Hummus', 'Jam', 'Jelly', 'Popcorn', 'Rolls', 
                     'Salsa', 'Side', 'Snack']
@@ -30,6 +30,9 @@ COURSE_DEFINITIONS = [
 ]
 
 def format_course_display(course_index: int) -> str:
+    '''
+    Returns the displayName in the COURSE_DEFINTIIONS constanta the input index.
+    '''
     return COURSE_DEFINITIONS[course_index]['displayName']
 
 def build(recipe_df: pd.DataFrame):

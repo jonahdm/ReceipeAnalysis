@@ -10,9 +10,19 @@ st.set_page_config(layout="wide")
 
 @st.cache_data()
 def clean_common_ingredient_summary_data(this_df: pd.DataFrame) -> pd.DataFrame:
-    this_df['ingredient'] = [this_ingredient.replace('_', ' ') for this_ingredient in this_df['ingredient']]
-    this_df['total'] = this_df['total'].round(2)
-    return this_df
+    '''
+    Performs basic formatting of values on the input dataframe.
+
+    Args:
+        this_df: Expected to be the contents of recipe_data.csv generated from DataPipeline/seriouis_eats_dashboard_data_prep.py .
+
+    Returns:
+        return_df: The input DataFrame with some filler characters removed and numbers rounded.
+    '''
+    return_df = this_df.copy()
+    return_df['ingredient'] = [this_ingredient.replace('_', ' ') for this_ingredient in return_df['ingredient']]
+    return_df['total'] = return_df['total'].round(2)
+    return return_df
 
 ## The app launches with "streamlit run dashboard_main.py" so namespace is not strictly necessary. It is included here to keep formatting convetion with other files.
 if __name__ == '__main__':

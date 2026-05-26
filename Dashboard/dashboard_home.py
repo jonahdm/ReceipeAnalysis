@@ -4,7 +4,16 @@ import isodate
 import pandas as pd
 import streamlit as st
 
-def build_common_ingredient_chart(common_ingredient_df: pd.DataFrame):
+def build_common_ingredient_chart(common_ingredient_df: pd.DataFrame) -> alt.Chart:
+    '''
+    Uses the input DataFrame to build an Altair chart suitable for display on a Streamlit page.
+
+    Args:
+        common_ingredient_df: Expected to be the contents of common_ingredients_summary.csv generated from DataPipeline/seriouis_eats_dashboard_data_prep.py .
+    
+    Returns:
+        common_ingredient_chart: A chart displaying the count of commonly found ingredients within the recipe dataset.
+    '''
     common_ingredient_chart = alt.Chart(
         common_ingredient_df,
         title = alt.Title('What would you need to make one of everything?',
