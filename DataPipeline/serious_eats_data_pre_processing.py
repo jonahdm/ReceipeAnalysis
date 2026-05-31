@@ -16,7 +16,9 @@ def extract_page_schema_from_string(page_string: str) -> dict:
     Returns:
         return_dict: The schema contained within the HTML <script> tags of the page string.
     '''
-    script_start = r'<script id="schema-lifestyle_1-0" class="comp schema-lifestyle mntl-schema-unified" type="application/ld\+json">\['
+    ## TODO: This regex pattern is fragile. A better pattern would pull the dict by locating the string ""@context": "http://schema.org","
+    # script_start = r'<script id="schema-lifestyle_1-0" class="comp schema-lifestyle mntl-schema-unified" type="application/ld\+json">\['
+    script_start = r'ype="application/ld\+json">\['
     script_end = r'\]</script>'
     script_pattern = f'{script_start}(.*){script_end}'
     
@@ -42,7 +44,6 @@ if __name__ == '__main__':
     type_list = []
 
     for this_file in os.listdir(raw_content_loc):
-
         if os.path.isfile(f'{raw_content_loc}/{this_file}') and this_file.endswith('.txt'):
             
             this_file_name = re.sub('.txt', '', this_file)

@@ -117,32 +117,36 @@ if __name__ == '__main__':
 
     for this_file in os.listdir(recipe_processed_content_loc):
         if '00_' not in this_file: # Ignore summary files
+            try:
+                ## Read recipe data from serious_eats-Recipe_processing.py
+                with open(f'{recipe_processed_content_loc}/{this_file}', 'r') as this_file:
+                    this_recipe_dict = json.load(this_file)
+                this_file.close()
 
-            ## Read recipe data from serious_eats-Recipe_processing.py
-            with open(f'{recipe_processed_content_loc}/{this_file}', 'r') as this_file:
-                this_recipe_dict = json.load(this_file)
-            this_file.close()
+                ## Set None default for list of list fields
+                if ('recipeCategory' not in this_recipe_dict.keys()) or (this_recipe_dict['recipeCategory'] == None):
+                    this_recipe_dict['recipeCategory'] = ['None']
+                if 'recipeCuisine' not in this_recipe_dict.keys() or this_recipe_dict['recipeCuisine'] == None:
+                    this_recipe_dict['recipeCuisine'] = ['None']
 
-            ## Set None default for list of list fields
-            if ('recipeCategory' not in this_recipe_dict.keys()) or (this_recipe_dict['recipeCategory'] == None):
-                this_recipe_dict['recipeCategory'] = ['None']
-            if 'recipeCuisine' not in this_recipe_dict.keys() or this_recipe_dict['recipeCuisine'] == None:
-                this_recipe_dict['recipeCuisine'] = ['None']
+                ## Ensure that url is included for each recipe
+                if 'mainEntityOfPage' in this_recipe_dict.keys() and '@id' in this_recipe_dict['mainEntityOfPage'].keys():
+                    this_recipe_dict['url'] = this_recipe_dict['mainEntityOfPage']['@id']
 
-            ## Ensure that url is included for each recipe
-            if 'mainEntityOfPage' in this_recipe_dict.keys() and '@id' in this_recipe_dict['mainEntityOfPage'].keys():
-                this_recipe_dict['url'] = this_recipe_dict['mainEntityOfPage']['@id']
+                ## Build recipe summary dicts
+                this_recipe_summ = {key: this_recipe_dict[key] for key in recipe_summ_keep_keys if key in this_recipe_dict}
+                all_recipe_summ_dicts.append(this_recipe_summ)
 
-            ## Build recipe summary dicts
-            this_recipe_summ = {key: this_recipe_dict[key] for key in recipe_summ_keep_keys if key in this_recipe_dict}
-            all_recipe_summ_dicts.append(this_recipe_summ)
-
-            ## Build recipe ingredient dicts
-            if 'recipeIngredient' in this_recipe_dict.keys():
-                for this_ingredient in this_recipe_dict['recipeIngredient']:
-                    this_ingredient_dict = {key: this_ingredient[key] for key in ingredient_keep_keys if key in this_ingredient}
-                    all_ingredient_dicts.append(this_ingredient)
-
+                ## Build recipe ingredient dicts
+                if 'recipeIngredient' in this_recipe_dict.keys():
+                    for this_ingredient in this_recipe_dict['recipeIngredient']:
+                        this_ingredient_dict = {key: this_ingredient[key] for key in ingredient_keep_keys if key in this_ingredient}
+                        all_ingredient_dicts.append(this_ingredient)
+            except Exception as E:
+                print(f'Error: {this_file}')
+                print(f'{E}')
+                print('------------------------------------------------------------------------')
+                
     ## Save basic page summary data to .json
     page_summ_dict = build_page_summary_dict(pre_processing_summary_dict, last_run_epoch)
     gf.save_dict_to_file(page_summ_dict, f'{dashboard_content_loc}/page_summary')

@@ -20,7 +20,7 @@ if __name__ == '__main__':
                     '--pre-processed-dir', 'Data/SeriousEats/SiteContentPreProcessed'])
 
     ## Step 4: Prep processed data for use in Dashboard
-    subprocess.run([sys.executable, 'DataPipeline/serious_eats_dashboard_data_prep.py', '--output-dir', 'Data/SeriousEats/RecipesProcessed',
+    subprocess.run([sys.executable, 'DataPipeline/serious_eats_dashboard_data_prep.py', '--output-dir', 'Data/SeriousEats/DashboardReady',
                     '--recipe-processed-dir', 'Data/SeriousEats/RecipesProcessed',
                     '--pre-processed-dir', 'Data/SeriousEats/SiteContentPreProcessed',
                     '--raw-content-dir', 'Data/SeriousEats/SiteContentRaw'

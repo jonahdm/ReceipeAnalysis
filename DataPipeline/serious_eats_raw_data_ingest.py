@@ -29,6 +29,7 @@ if __name__ == '__main__':
     url_list = [url['loc'] for url in full_url_list['urlset']['url']]
     url_names_list = [url.split('/')[-1] for url in url_list]
 
+    ## If run is an update and not a full refresh, find the recipes which aren't already on file.
     if args.full_refresh != 'True':
         new_url_list = []
         new_url_names_list = []
@@ -37,7 +38,7 @@ if __name__ == '__main__':
                 new_url_list.append(url_list[i])
                 new_url_names_list.append(url_names_list[i])
         url_list = new_url_list
-        new_url_names_list = new_url_names_list
+        url_names_list = new_url_names_list
 
     ## Use parsed sitemap to get other pages
     print('Requesting web pages from Serious Eats')
